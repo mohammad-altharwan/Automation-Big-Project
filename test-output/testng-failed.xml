@@ -3,13 +3,13 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="auto8.nytestcase">
+      <class name="TestCase.Mytest">
         <methods>
-          <include name="setup"/>
-          <include name="LogoutTest"/>
+          <include name="AddItemToThecart"/>
           <include name="AfterMyTest"/>
+          <include name="mySetup"/>
         </methods>
-      </class> <!-- auto8.nytestcase -->
+      </class> <!-- TestCase.Mytest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

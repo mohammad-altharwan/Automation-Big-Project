@@ -1,29 +1,41 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="1" total="3" passed="2" failed="0" skipped="0">
+<testng-results ignored="3" total="8" passed="5" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-09-10T16:03:40 EET" name="Default suite" finished-at="2025-09-10T16:03:54 EET" duration-ms="14066">
+  <suite started-at="2025-09-16T15:36:27 EET" name="Default suite" finished-at="2025-09-16T15:37:01 EET" duration-ms="34267">
     <groups>
     </groups>
-    <test started-at="2025-09-10T16:03:40 EET" name="Default test" finished-at="2025-09-10T16:03:54 EET" duration-ms="14066">
-      <class name="auto8.nytestcase">
-        <test-method is-config="true" signature="setup()[pri:0, instance:auto8.nytestcase@60957c0f]" started-at="2025-09-10T16:03:40 EET" name="setup" finished-at="2025-09-10T16:03:42 EET" duration-ms="2184" status="PASS">
+    <test started-at="2025-09-16T15:36:27 EET" name="Default test" finished-at="2025-09-16T15:37:01 EET" duration-ms="34267">
+      <class name="TestCase.Mytest">
+        <test-method is-config="true" signature="mySetup()[pri:0, instance:TestCase.Mytest@293a5f75]" started-at="2025-09-16T15:36:27 EET" name="mySetup" finished-at="2025-09-16T15:36:30 EET" duration-ms="2666" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="signup()[pri:1, instance:auto8.nytestcase@60957c0f]" started-at="2025-09-10T16:03:42 EET" name="signup" finished-at="2025-09-10T16:03:53 EET" duration-ms="10763" status="PASS">
+        </test-method> <!-- mySetup -->
+        <test-method signature="AddItemToTheCart()[pri:4, instance:TestCase.Mytest@293a5f75]" started-at="2025-09-16T15:36:30 EET" name="AddItemToTheCart" finished-at="2025-09-16T15:36:34 EET" duration-ms="4208" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- signup -->
-        <test-method signature="LogoutTest()[pri:3, instance:auto8.nytestcase@60957c0f]" started-at="2025-09-10T16:03:53 EET" name="LogoutTest" finished-at="2025-09-10T16:03:54 EET" duration-ms="1024" status="PASS">
+        </test-method> <!-- AddItemToTheCart -->
+        <test-method signature="AddItemToTheCart()[pri:4, instance:TestCase.Mytest@293a5f75]" started-at="2025-09-16T15:36:34 EET" name="AddItemToTheCart" finished-at="2025-09-16T15:36:38 EET" duration-ms="4243" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- LogoutTest -->
-        <test-method is-config="true" signature="AfterMyTest()[pri:0, instance:auto8.nytestcase@60957c0f]" started-at="2025-09-10T16:03:54 EET" name="AfterMyTest" finished-at="2025-09-10T16:03:54 EET" duration-ms="1" status="PASS">
+        </test-method> <!-- AddItemToTheCart -->
+        <test-method signature="AddItemToTheCart()[pri:4, instance:TestCase.Mytest@293a5f75]" started-at="2025-09-16T15:36:38 EET" name="AddItemToTheCart" finished-at="2025-09-16T15:36:53 EET" duration-ms="14495" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AddItemToTheCart -->
+        <test-method signature="AddItemToTheCart()[pri:4, instance:TestCase.Mytest@293a5f75]" started-at="2025-09-16T15:36:53 EET" name="AddItemToTheCart" finished-at="2025-09-16T15:36:56 EET" duration-ms="3609" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AddItemToTheCart -->
+        <test-method signature="AddItemToTheCart()[pri:4, instance:TestCase.Mytest@293a5f75]" started-at="2025-09-16T15:36:56 EET" name="AddItemToTheCart" finished-at="2025-09-16T15:37:01 EET" duration-ms="4942" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AddItemToTheCart -->
+        <test-method is-config="true" signature="AfterMyTest()[pri:0, instance:TestCase.Mytest@293a5f75]" started-at="2025-09-16T15:37:01 EET" name="AfterMyTest" finished-at="2025-09-16T15:37:01 EET" duration-ms="0" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- AfterMyTest -->
-      </class> <!-- auto8.nytestcase -->
+      </class> <!-- TestCase.Mytest -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>
