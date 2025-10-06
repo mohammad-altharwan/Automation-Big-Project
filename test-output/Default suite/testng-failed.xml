@@ -5,7 +5,12 @@
     <classes>
       <class name="TestCase.Mytest">
         <methods>
+<<<<<<< HEAD
           <include name="AddItemToThecart"/>
+=======
+          <include name="setup"/>
+          <include name="AddItemToCart"/>
+>>>>>>> 7e86f9e18322438488aa62789984bfb416dcd8b7
           <include name="AfterMyTest"/>
           <include name="mySetup"/>
         </methods>
